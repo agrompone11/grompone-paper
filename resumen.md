@@ -25,10 +25,10 @@ Procedimiento formal de selección o codificación de textos: no se indica.
 
 ## Hallazgos
 
-- **Dos fases claras.** Primero hubo una coalición proteccionista del Ejecutivo, la mayoría del Congreso, industriales y artesanos, que culminó en la Ley de Artesanos de 1849 con aranceles del 90% (pp. 230-232). Desde 1850 se impusieron los liberales, y en 1852 se aprobó el Reglamento de Comercio más liberal hasta entonces (pp. 232-234).
+- **Dos fases claras.** Primero hubo una coalición proteccionista del Ejecutivo, la mayoría del Congreso, industriales y artesanos, que culminó en la Ley de Artesanos de 1849 con aranceles del 90% (pp. 230-232). Ello se condice con lo plantaeado por Gootenberg (1998). Desde 1850 se impusieron los liberales, y en 1852 se aprobó el Reglamento de Comercio más liberal hasta entonces (pp. 232-234).
 - **Tras el giro liberal, el debate casi desapareció.** El consenso liberal se volvió hegemónico por décadas (p. 234).
 - **Ambos bandos usaron el rechazo a la Colonia.** Los liberales culpaban a las restricciones heredadas de España. Los proteccionistas asociaban a la Colonia con la idea de un "Perú minero" (pp. 236-238).
-- **Ambos definieron una identidad económica fija para el Perú.** Para los liberales era un país minero y agrícola por naturaleza. Para los proteccionistas debía volverse un país manufacturero (pp. 238-240).
+- **Ambos definieron una identidad económica fija para el Perú.** Para los liberales era un país minero y agrícola por naturaleza. Para los proteccionistas debía volverse un país manufacturero como única vía para el progrso (pp. 238-240).
 - **La Economía Política se usó como argumento de autoridad.** Los liberales la usaron de forma más sistemática (citando a Smith y Bastiat). Los proteccionistas también recurrieron a ella, con argumentos cercanos a List (pp. 240-244).
 - El autor considera este debate **el primer debate tecnocrático sistemático** de la República peruana (pp. 243, 244).
 
